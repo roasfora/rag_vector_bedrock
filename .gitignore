@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# streamlit
+.streamlit/
+
+# vscode
+.vscode/
+
+# mac/win
+.DS_Store
+Thumbs.db
